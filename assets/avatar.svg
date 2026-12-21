@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0e7ff" />
+      <stop offset="100%" stop-color="#dbeafe" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg)" />
+  <circle cx="120" cy="92" r="40" fill="#64748b" opacity="0.55" />
+  <path d="M52 212c8-44 36-68 68-68s60 24 68 68" fill="#64748b" opacity="0.55" />
+  <text x="120" y="226" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#475569">
+    Replace with avatar.jpg
+  </text>
+</svg>
